@@ -1,0 +1,24 @@
+title: Adrian Sanchez Torrejon | Portfolio
+email: ast.fuertecortadura@gmail.com
+description: >- # Breve descripción para buscadores
+  Administrador de Redes y Experto en Ciberseguridad (en poco).
+baseurl: "" # Déjalo vacío si el repo se llama usuario.github.io
+url: "https://ubiquitous-adventure-y72zwog.pages.github.io/"
+
+# Selección de tema (puedes probar: minima, architect, cayman, slate)
+theme: minima
+
+# Configuración de navegación (depende del tema)
+header_pages:
+  - index.md
+  - write-ups.md
+
+# Plugins útiles
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+collections:
+  writeups:
+    output: true
+    permalink: /writeups/:name
